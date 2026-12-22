@@ -356,3 +356,19 @@ h1 {
   .answer-row { flex-direction: column; }
   .btn-primary { width: 100%; }
 }
+
+.secret-code {
+  margin-top: 8px;
+  padding: 18px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(242, 178, 62, .35);
+  background: #0d0b09;
+  color: #ffe3a8;
+  font-family: "Cascadia Mono", Consolas, "Courier New", monospace;
+  font-size: 15px;
+  line-height: 1.9;
+  letter-spacing: .06em;
+  word-break: break-word;
+  text-align: center;
+  user-select: all;
+}
