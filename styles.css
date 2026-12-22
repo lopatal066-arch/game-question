@@ -45,6 +45,39 @@ body {
   to { transform: translateY(0); opacity: 1; }
 }
 
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand-name {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.brand-tag {
+  font-size: 11px;
+  letter-spacing: .04em;
+  color: var(--muted);
+}
+
+.footer-brand {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+  letter-spacing: .03em;
+  color: #6f6253;
+}
+
 .badge {
   display: inline-block;
   font-size: 11px;
