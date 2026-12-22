@@ -1,1 +1,46 @@
-﻿<!doctype html><meta charset="utf-8"><title>Вопрос</title><img src="game.png" width="260" style="image-rendering:pixelated">
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Что это за игра?</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231f1b17'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle'%3E%3F%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <div class="badge">Финальный вопрос</div>
+    <h1>Что это за игра?</h1>
+    <p class="lead">Перед тобой фрагмент. Назови игру, из которой этот персонаж.</p>
+
+    <figure class="evidence">
+      <div class="photo">
+        <img src="game.png" alt="Фрагмент с персонажем игры" width="260" height="240">
+      </div>
+      <figcaption>Улика · увеличено в 4 раза</figcaption>
+    </figure>
+
+    <div id="form-area">
+      <div class="answer-row">
+        <input id="answer" type="text" placeholder="Название игры" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <button id="submit" class="btn btn-primary">Ответить</button>
+      </div>
+      <div id="msg" class="msg"></div>
+      <button id="hint-btn" class="hint-btn" type="button">Нужна подсказка?</button>
+      <div id="hint" class="hint hidden"></div>
+    </div>
+
+    <div id="success" class="success hidden">
+      <div class="success-emoji">🎉</div>
+      <h2>Верно!</h2>
+      <p>Это <b>Teeworlds</b> — а точнее, её популярная модификация <b>DDNet</b>. Круглый персонаж с глазами и ногами — это «Tee».</p>
+      <p class="success-sub">Ты прошёл всю цепочку: мат за 30 секунд → шифр Цезаря → вопрос об игре. Красиво!</p>
+      <a class="btn back-link" href="https://lopatal066-arch.github.io/postav-mat/">Вернуться к шахматам</a>
+    </div>
+  </main>
+
+  <div id="confetti" class="confetti"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
