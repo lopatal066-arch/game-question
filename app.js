@@ -83,6 +83,15 @@
     }
 
     const rawNorm = String(value || "").toLowerCase().replace(/[^a-zа-яё0-9]/g, "");
+    const rawPhrase = String(value || "").trim().toLowerCase().replace(/\s+/g, " ");
+
+    // Секретная фраза после бота
+    if (rawPhrase === "я вовсе не геймер" || rawPhrase === "я вовсе не геймер\"") {
+      formArea.classList.add("hidden");
+      document.getElementById("secret").classList.remove("hidden");
+      return;
+    }
+
     const correct = ANSWERS.indexOf(norm) !== -1 ||
       RU_ANSWERS.indexOf(rawNorm) !== -1 ||
       norm.indexOf("teeworld") === 0 ||
